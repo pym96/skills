@@ -22,7 +22,7 @@ and it becomes available to every agent that reads this repo.
 | [`project-market-fit`](project-market-fit/SKILL.md) | Match existing projects to hiring needs, research relevance gaps, and prioritize the smallest useful improvement from feedback. |
 | [`engineering-judgment`](engineering-judgment/SKILL.md) | Turn technical work into persuasive resume bullets, project deep dives, and system design answers through problem value, trade-offs, mechanisms, and evidence. |
 | [`paper-reader`](paper-reader/SKILL.md) | Review paper drafts through explicit reader roles: elevator-pitch, logic-gap, counter-argument, signpost-check, engineer-translation. |
-| [`scientific-narrative`](scientific-narrative/SKILL.md) | Organize an empirical paper around its strongest controlled result, give each section a distinct purpose, and tie each interpretation to what the experiment measures. |
+| [`scientific-narrative`](scientific-narrative/SKILL.md) | Draft an empirical paper or section from notes and results, starting with a research question and grounding each claim in the available evidence. |
 | [`write-method-causally`](write-method-causally/SKILL.md) | Rewrite method sections as causal narratives — separate How from Why, turn component inventories into research prose. |
 | [`tool-first-determinism`](tool-first-determinism/SKILL.md) | Enforce tool-first handling for deterministic tasks (counting, arithmetic, string ops) instead of long reasoning. |
 
