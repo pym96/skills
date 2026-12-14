@@ -1,18 +1,30 @@
 ---
 name: optimize-by-analogy
-description: Uses analogy to find optimizations for a computational bottleneck. Use when a user is stuck optimizing a system or asks what technique a familiar problem could lend it.
+description: Derives optimization ideas from computer science first principles and analogous problems. Use when a user is stuck on a computational bottleneck or wants to borrow a technique from another domain.
 ---
 
 # Optimize by Analogy
 
-1. **Locate the bottleneck.** Use a trace, the code, or the user's observations to identify the workload and costly operation. State the target metric and the constraint a change must preserve. If the cause is uncertain, label it as a hypothesis and identify the measurement that would settle it.
+## 1. Model the bottleneck
 
-2. **Distill the principle.** State a prediction that still makes sense after removing the project's vocabulary. Use the form “When ___ holds, changing ___ should improve ___ because ___.”
+Use the workload, code, or measurements to identify the costly operation. State the objective, the resource or correctness constraint, the decision you can change, and what is knowable at that point. If the bottleneck is suspected, name the observation that would confirm it.
 
-3. **Demonstrate the principle twice.** Choose familiar problems that exploit the relationship in different ways. For each, walk one small input through the decision and show what work or error it saves. If the two demos suggest the same intervention, replace one.
+## 2. Derive a computer science principle
 
-4. **Bring each mechanism back.** Beside each demo, name the corresponding operation in the user's system, the information available when it runs, and the change the analogy suggests. Identify the assumption most likely to break. Discard a candidate if a required input arrives too late or its cost violates the constraint. If both fail, use the failed assumption to refine the principle. If feasibility hinges on a missing measurement, make that measurement the first experiment.
+Remove the project vocabulary. Compare two feasible decisions under the same constraint. Use a cost equation, a bound, an invariant, or a small counterexample to show when one wins. For example, if a cache lookup costs L and a hit avoids C units of work, the expected saving per request is the hit rate times C minus L, before maintenance costs.
 
-5. **Pick the first experiment.** Choose the cheapest comparison that could disprove a surviving idea. Specify the baseline, the one change, what stays fixed, and which outcome on the target metric would justify pursuing or dropping it. Include the cost of the borrowed mechanism in the comparison.
+State what follows from the model, which assumption could reverse the conclusion, and which quantity the real system must estimate or measure. If the argument already assumes the proposed optimization works, return to the two decisions.
 
-For BVI query allocation, or to see a complete transfer from two demos to one experiment, read [the BVI worked example](bvi-query-allocation.md).
+## 3. Find two familiar problems with the same structure
+
+Use the unresolved question from step 2 to select the cases. For each, map the scarce resource, decision, and information available at decision time. Walk a small input through the familiar solution and show why the principle predicts its effect. Replace a case if the mapping fails or both cases teach the same intervention.
+
+## 4. Transfer each mechanism back
+
+Beside each case, identify where the original system could make the corresponding decision, what it would read, what work would change, and what overhead it adds. Give one concrete case where the analogy breaks. Reject transfers that violate the constraint or require unavailable information. If both fail, revisit the principle using the failed assumption. If feasibility remains unclear, end with the measurement that would resolve it.
+
+## 5. Choose the first experiment
+
+Pick the cheapest test of the assumption most likely to overturn a candidate. If the bottleneck itself is uncertain, test that first. Specify the baseline, one change, controls, metric, and decision rule. Account for the borrowed mechanism's cost and distinguish predicted outcomes from measurements.
+
+For BVI query allocation or an example of deriving a principle by exchanging two choices, read [the BVI worked example](bvi-query-allocation.md).
