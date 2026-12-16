@@ -99,32 +99,6 @@ dependency is unavailable, the skill reports it and follows its limited fallback
 `engineering-judgment` helps express technical work for projects, resumes, and
 interviews; neither skill requires the other.
 
-## Finding an optimization and checking its system cost
-
-Start with [`optimize-by-analogy`](optimize-by-analogy/SKILL.md) when you need
-ideas for a bottleneck. Start with [`systems-design-reasoning`](systems-design-reasoning/SKILL.md)
-when you need to choose a design. Each works independently. To install both
-for Codex in the current project, run
-
-```sh
-npx skills@latest add pym96/skills --skill systems-design-reasoning --skill optimize-by-analogy --agent codex --yes
-```
-
-For example, ask the two skills to work together on [BVI query allocation](optimize-by-analogy/bvi-query-allocation.md).
-
-> $systems-design-reasoning $optimize-by-analogy How could we improve BVI image
-> quality at a fixed neural query count while staying within the frame deadline?
-
-The design review starts with uniform selection. Search reranking suggests
-scoring samples up front. Adaptive integration suggests spending part of the
-budget on probes, then waiting for their results before the second batch.
-The review weighs the cost of scoring against the extra synchronization.
-
-One possible recommendation is to test ranking first because it needs only
-one query batch. Keep it if it reduces mean absolute image error on the same
-held-out views at the same query count and the full frame, including selection,
-meets the deadline.
-
 ## Composing delivery and testing
 
 Invoke `/evidence-gated-delivery 5m 2h best effort` to supervise the current
