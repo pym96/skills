@@ -1,6 +1,6 @@
 ---
 name: systems-design-reasoning
-description: Systems design reasoning through resource sharing, isolation, composition, and abstraction. Use when comparing infrastructure architectures or explaining how resource and boundary choices produce whole-system behavior; not for routine implementation or resume wording.
+description: Systems design reasoning through sharing, isolation, composition, and abstraction. Use when comparing architectures, explaining resource boundaries, or checking the system-wide effects of an optimization from optimize-by-analogy.
 ---
 
 # Systems Design Reasoning
@@ -33,6 +33,8 @@ Name the kind of independence: scheduling, memory access, filesystem visibility,
 **Done when:** every material sharing relationship has a stated boundary and mechanism, or an explicit gap; “isolated” never stands alone as evidence.
 
 ## 3. Apply the four lenses to actual alternatives
+
+If `optimize-by-analogy` supplied candidates, compare them directly. Otherwise, when a bottleneck leaves no viable alternative or the user requests both skills, use steps 2–4 of `optimize-by-analogy` when available. Pass the baseline, binding constraint, and decision that can change. Compare the returned mechanisms and their failure cases against the baseline.
 
 | Lens | Decision to make | Cost or failure to examine |
 |---|---|---|

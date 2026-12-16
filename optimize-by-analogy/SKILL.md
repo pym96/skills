@@ -1,6 +1,6 @@
 ---
 name: optimize-by-analogy
-description: Derives optimization ideas from computer science first principles and analogous problems. Use when a user is stuck on a computational bottleneck or wants to borrow a technique from another domain.
+description: Derives optimizations from computer science first principles and analogous problems. Use when a user is stuck on a computational bottleneck, wants to borrow a technique, or needs new alternatives during systems-design-reasoning.
 ---
 
 # Optimize by Analogy
@@ -22,6 +22,8 @@ Use the unresolved question from step 2 to select the cases. For each, map the s
 ## 4. Transfer each mechanism back
 
 Beside each case, identify where the original system could make the corresponding decision, what it would read, what work would change, and what overhead it adds. Give one concrete case where the analogy breaks. Reject transfers that violate the constraint or require unavailable information. If both fail, revisit the principle using the failed assumption. If feasibility remains unclear, end with the measurement that would resolve it.
+
+If `systems-design-reasoning` requested alternatives, return the candidates and failure cases to that review now. Otherwise, if a candidate changes shared resources, component boundaries, or queueing, use steps 2–4 of that skill when available. Carry forward the baseline and candidates. Use the cost most likely to reverse the choice to guide the experiment below.
 
 ## 5. Choose the first experiment
 
