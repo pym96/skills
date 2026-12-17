@@ -61,7 +61,7 @@ available_skills() {
   if [ -n "$found" ]; then
     echo $found
   else
-    echo "academic-paper-readme paper-reader write-method-causally tool-first-determinism engineering-judgment project-market-fit regression-guard pytest-test-design executable-contracts evidence-gated-delivery systems-design-reasoning supervised-delivery optimization-review optimize-by-analogy"
+    echo "academic-paper-readme paper-reader write-method-causally tool-first-determinism engineering-judgment project-market-fit regression-guard pytest-test-design executable-contracts evidence-gated-delivery systems-design-reasoning supervised-delivery optimization-review optimize-by-analogy loop"
   fi
 }
 
@@ -80,6 +80,9 @@ install_one() {
   else
     files="SKILL.md"
     case "$name" in
+      loop)
+        files="$files agents/openai.yaml"
+        ;;
       optimize-by-analogy)
         files="$files bvi-query-allocation.md"
         ;;

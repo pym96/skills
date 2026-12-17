@@ -1,0 +1,4 @@
+interface:
+  display_name: "Loop"
+  short_description: "Repeat bounded checks using available scheduling tools"
+  default_prompt: "Use $loop to check progress every 5 minutes for up to one hour, stopping when the task finishes."

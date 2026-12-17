@@ -18,6 +18,7 @@ and it becomes available to every agent that reads this repo.
 | [`optimize-by-analogy`](optimize-by-analogy/SKILL.md) | Distill a bottleneck into a computer science principle, borrow mechanisms from familiar problems, and choose an experiment to test the transfer. |
 | [`optimization-review`](optimization-review/SKILL.md) | Decide whether to replace an existing implementation by checking what callers can observe and comparing the full cost under the target workload. |
 | [`evidence-gated-delivery`](evidence-gated-delivery/SKILL.md) | Master–Working–Regulator orchestration, bounded loop supervision, and independent evidence gates. |
+| [`loop`](loop/SKILL.md) | Repeat a prompt or skill at a chosen interval using a native scheduler or foreground polling, stopping on completion, cancellation, or a time limit. |
 | [`executable-contracts`](executable-contracts/SKILL.md) | Turn recurring mistakes into API constraints, executable checks, runtime controls, or enforced delivery gates. |
 | [`pytest-test-design`](pytest-test-design/SKILL.md) | Design behavioral Python tests with isolated fixtures, explicit parametrization, and minimal runner extensions. |
 | [`regression-guard`](regression-guard/SKILL.md) | Verify fixes with red/green evidence, retain behavioral regression tests, and integrate checks into existing CI. |
