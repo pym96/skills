@@ -14,7 +14,7 @@ and it becomes available to every agent that reads this repo.
 | Skill | What it does |
 |---|---|
 | [`supervised-delivery`](supervised-delivery/SKILL.md) | Compatibility entrypoint; use evidence-gated-delivery for the canonical workflow. |
-| [`compare-approaches`](compare-approaches/SKILL.md) | Compare viable options against the same criteria, recommend one, and explain what would change the decision. |
+| [`compare-approaches`](compare-approaches/SKILL.md) | Find viable alternatives, weigh their trade-offs against the task, choose one, and explain when another would win. |
 | [`systems-design-reasoning`](systems-design-reasoning/SKILL.md) | Analyze resource sharing, enforced boundaries, composition, and abstraction through constraints and whole-system trade-offs. |
 | [`optimize-by-analogy`](optimize-by-analogy/SKILL.md) | Distill a bottleneck into a computer science principle, borrow mechanisms from familiar problems, and choose an experiment to test the transfer. |
 | [`optimization-review`](optimization-review/SKILL.md) | Decide whether to replace an existing implementation by checking what callers can observe and comparing the full cost under the target workload. |

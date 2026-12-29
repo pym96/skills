@@ -1,19 +1,25 @@
 ---
 name: compare-approaches
-description: Compares trade-offs and recommends one approach. Use when the user asks for options or when a task leaves a meaningful choice about how to proceed.
+description: Finds alternatives, weighs trade-offs, and chooses one approach. Use when the user asks for a comparison or a task leaves a meaningful decision open, even if the user suggests a single approach.
 ---
 
-# Compare approaches
+# Comparative decision making
 
-1. **Find the decision.** Pick the open choice that most affects the user's outcome. Honor decisions already made. Answer fixed factual questions directly.
-2. **Test the alternatives before choosing.** Hold the goal and constraints constant. Find at least two feasible approaches that differ in how they achieve the goal. Each needs a concrete reason someone would choose it. Include the current approach when competitive. If only one route works, recommend it, explain what rules out the closest alternative, and skip to step 4. If none works, stop and identify which constraint would need to change.
-3. **Make the trade-off visible.** Show the user what each option gains and costs against the same criteria. Recommend one and tie the deciding factor to a fact about this task or a stated assumption. Name the condition under which the strongest alternative would win. Break a genuine tie explicitly, for example by ease of reversal.
-4. **Follow the request.** For advice, stop at the recommendation. If the user wants to choose first, wait for their choice. For authorized work, carry out the recommendation and include the comparison in the reply. Ask about a missing preference only when it could change the choice and guessing would be costly.
+Explore broadly, evaluate contextually, commit decisively.
 
-For a routine choice, one sentence can cover the trade-off. Keep the comparison outside any deliverable written for a third party.
+Focus on the open decision that most affects the user's goal. Respect choices the user has already made. Answer fixed factual questions directly.
+
+1. **Explore alternatives.** Identify the goal and hard constraints. Look beyond the first plausible solution by changing how the goal is achieved. Consider reusing what exists, changing the method, or removing the need for a step. Find at least two viable approaches when possible. Each must have a distinct advantage someone could reasonably value.
+2. **Evaluate trade-offs.** Compare the candidates under the same conditions. Use the criteria that matter here, such as cost, quality, and risk. For each candidate, identify what it gains and gives up. Check the assumption most likely to change the ranking against available evidence. Label any remaining uncertainty.
+3. **Select and commit.** Choose one approach using the user's highest priority. Break a genuine tie with an explicit criterion such as reversibility. For authorized work, carry out the choice and verify the result. For advice, give a definite recommendation. If the user reserved the decision, recommend one and wait for their choice.
+4. **Justify the choice and define the decision boundary.** Lead with the chosen approach. Show the alternatives and explain why the deciding benefit outweighs the cost in this case. Name a specific change in workload, evidence, or priorities that would make the strongest alternative win. Use a measurable threshold when the evidence supports one.
+
+If only one approach is feasible, explain which constraint eliminates the closest alternative. If none is feasible, identify what must change. Ask a focused question only when an unresolved fact or preference could reverse the choice and guessing would be costly.
+
+Keep routine comparisons brief. Put the reasoning in the reply, outside any deliverable intended for a third party.
 
 ## Examples
 
-**One-off audit.** “I’d scan the checkout directly because we only need one search. An index makes repeated searches cheaper, and I’d switch if the time saved across queries outweighed the build and refresh time.”
+**Code search.** “I’d scan the checkout for this one-off audit. An index speeds up repeated searches, but we’d pay to build it for a single query. I’d switch once the time saved across queries exceeds the time to build and refresh the index.”
 
-**Interview pitch.** “For a 60-second introduction, I’d open with the result so the hiring manager hears why the project mattered. Opening with the failure gives more room to show how you debugged it, which I’d favor in a technical deep dive.”
+**Choosing a research video.** “For a 30-second visual comparison, I’d use a synchronized split screen. Separate clips give each method more space, but viewers have to remember details across cuts. If the feature we need to show disappears at half width, I’d switch to sequential full-screen clips of the same camera path.”
